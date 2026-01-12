@@ -1,3 +1,19 @@
+Hello, Jackey Sang
+I came across your profile while reviewing strong blockchain builders on GitHub, and your background immediately stood out to me. You’ve clearly worked at the level where architecture, security, and long-term product thinking really matter.
+
+We’re currently building a Web3 ecosystem that brings together DeFi and decentralized gaming/staking.We’re now expanding our team and seeking a CTO and skilled engineers to drive the development of our ecosystem (remote, full-time or part-time).Given your expertise and leadership in this field, I believe your insights could be instrumental in shaping the future of this project.
+
+If you are interested in this, let me know.
+
+You can reach me on Telegram: @CryptoTechHiring or book a meeting using this and let me know:
+
+https://calendly.com/interview-steve/30min
+
+Looking forward to connecting,
+Steve Johnson
+
+
+
 [![GitHub license](https://img.shields.io/github/license/microsoft/Web-Dev-For-Beginners.svg)](https://github.com/microsoft/Web-Dev-For-Beginners/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/microsoft/Web-Dev-For-Beginners.svg)](https://GitHub.com/microsoft/Web-Dev-For-Beginners/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/microsoft/Web-Dev-For-Beginners.svg)](https://GitHub.com/microsoft/Web-Dev-For-Beginners/issues/)
